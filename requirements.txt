@@ -1,0 +1,10 @@
+zvec
+pypdf
+sentence-transformers
+watchdog
+openai
+google-generativeai
+python-dotenv
+pyyaml
+rich
+requests
